@@ -1,0 +1,254 @@
+[
+  {
+    "Uuid": "00000001-0001-4000-8000-000000000001",
+    "Name": "The Witcher 3: Wild Hunt",
+    "Publisher": "CD Projekt",
+    "Type": "RPG",
+    "Completed": true,
+    "CompletionRate": 85,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000002-0002-4000-8000-000000000002",
+    "Name": "Elden Ring",
+    "Publisher": "FromSoftware",
+    "Type": "Action RPG",
+    "Completed": true,
+    "CompletionRate": 62,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000003-0003-4000-8000-000000000003",
+    "Name": "God of War Ragnarok",
+    "Publisher": "Sony Interactive Entertainment",
+    "Type": "Action",
+    "Completed": true,
+    "CompletionRate": 48,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000004-0004-4000-8000-000000000004",
+    "Name": "Red Dead Redemption 2",
+    "Publisher": "Rockstar Games",
+    "Type": "Action Adventure",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000005-0005-4000-8000-000000000005",
+    "Name": "Cyberpunk 2077",
+    "Publisher": "CD Projekt",
+    "Type": "RPG",
+    "Completed": true,
+    "CompletionRate": 55,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000006-0006-4000-8000-000000000006",
+    "Name": "Hades",
+    "Publisher": "Supergiant Games",
+    "Type": "Rogue-like",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000007-0007-4000-8000-000000000007",
+    "Name": "Hollow Knight",
+    "Publisher": "Team Cherry",
+    "Type": "Metroidvania",
+    "Completed": true,
+    "CompletionRate": 73,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000008-0008-4000-8000-000000000008",
+    "Name": "Dark Souls III",
+    "Publisher": "FromSoftware",
+    "Type": "Action RPG",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000009-0009-4000-8000-000000000009",
+    "Name": "Assassins Creed Valhalla",
+    "Publisher": "Ubisoft",
+    "Type": "Action RPG",
+    "Completed": false,
+    "CompletionRate": 41,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000010-0010-4000-8000-000000000010",
+    "Name": "The Legend of Zelda: Breath of the Wild",
+    "Publisher": "Nintendo",
+    "Type": "Adventure",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000011-0011-4000-8000-000000000011",
+    "Name": "Super Mario Odyssey",
+    "Publisher": "Nintendo",
+    "Type": "Platformer",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000012-0012-4000-8000-000000000012",
+    "Name": "Minecraft",
+    "Publisher": "Mojang",
+    "Type": "Sandbox",
+    "Completed": false,
+    "CompletionRate": 30,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000013-0013-4000-8000-000000000013",
+    "Name": "Final Fantasy VII Remake",
+    "Publisher": "Square Enix",
+    "Type": "JRPG",
+    "Completed": false,
+    "CompletionRate": 67,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000014-0014-4000-8000-000000000014",
+    "Name": "Resident Evil 4 Remake",
+    "Publisher": "Capcom",
+    "Type": "Survival Horror",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000015-0015-4000-8000-000000000015",
+    "Name": "Sekiro: Shadows Die Twice",
+    "Publisher": "FromSoftware",
+    "Type": "Action",
+    "Completed": false,
+    "CompletionRate": 58,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000016-0016-4000-8000-000000000016",
+    "Name": "Death Stranding",
+    "Publisher": "Kojima Productions",
+    "Type": "Action Adventure",
+    "Completed": true,
+    "CompletionRate": 100,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000017-0017-4000-8000-000000000017",
+    "Name": "Control",
+    "Publisher": "Remedy Entertainment",
+    "Type": "Action",
+    "Completed": false,
+    "CompletionRate": 52,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000018-0018-4000-8000-000000000018",
+    "Name": "Baldurs Gate 3",
+    "Publisher": "Larian Studios",
+    "Type": "CRPG",
+    "Completed": false,
+    "CompletionRate": 39,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "00000019-0019-4000-8000-000000000019",
+    "Name": "Monster Hunter World",
+    "Publisher": "Capcom",
+    "Type": "Action RPG",
+    "Completed": false,
+    "CompletionRate": 60,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "b582f591-0362-444f-b935-4ed65f40c216",
+    "Name": "GTA V",
+    "Publisher": "Rockstar Games",
+    "Type": "Action Adventure",
+    "Completed": false,
+    "CompletionRate": 0,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "f2d70e38-71d8-4159-a23a-9978854bfd5e",
+    "Name": "Dofus",
+    "Publisher": "Ankama Games",
+    "Type": "MMORPG",
+    "Completed": false,
+    "CompletionRate": 50,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "3fdef8c4-167e-4ce5-bf27-a2da10eb4511",
+    "Name": "World of Warcraft",
+    "Publisher": "Blizzard",
+    "Type": "MMORPG",
+    "Completed": false,
+    "CompletionRate": 10,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "e8f8e28b-b218-4275-8e24-3d24b32b6303",
+    "Name": "Horizon Zero Dawn",
+    "Publisher": "Sony",
+    "Type": "Action Adventure",
+    "Completed": true,
+    "CompletionRate": 90,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "c0207c06-994f-463d-8647-aac93de98440",
+    "Name": "A Plague Tale: Innocence",
+    "Publisher": "Focus",
+    "Type": "Action Adventure",
+    "Completed": true,
+    "CompletionRate": 91,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "cefd530b-a863-4062-8567-6bc661859712",
+    "Name": "A Plague Tale: Requiem",
+    "Publisher": "Focus",
+    "Type": "Action Adventure",
+    "Completed": true,
+    "CompletionRate": 95,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "330259e9-362b-4130-900a-7acb17c6de6c",
+    "Name": "Crash Bandicoot 4: It\u0027s About Time",
+    "Publisher": "Activision",
+    "Type": "Adventure",
+    "Completed": false,
+    "CompletionRate": 60,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "c4e3593f-3f07-4baa-8c13-8626f54a923d",
+    "Name": "Tomb Raider",
+    "Publisher": "Crystal Dynamics",
+    "Type": "RPG",
+    "Completed": true,
+    "CompletionRate": 96,
+    "ImageUrl": null
+  },
+  {
+    "Uuid": "fa64a9c3-f7ab-46f9-beb7-676ebedb451f",
+    "Name": "Tomb Raider",
+    "Publisher": "Crystal Dynamics",
+    "Type": "RPG",
+    "Completed": false,
+    "CompletionRate": 32,
+    "ImageUrl": "https://www.google.com/imgres?q=Tomb%20Raider%20(2013)\u0026imgurl=https%3A%2F%2Fcdn1.epicgames.com%2FsalesEvent%2FsalesEvent%2FEGS_TombRaiderGAMEOFTHEYEAREDITION_CrystalDynamics_S2_1200x1600-a700eac197c57b46cfc99a08b1d62589\u0026imgrefurl=https%3A%2F%2Fstore.epicgames.com%2Ffr%2Fp%2Ftomb-raider\u0026docid=XvSlC-M3VwROzM\u0026tbnid=iHvTyqwuMdrHRM\u0026vet=12ahUKEwj4oq-umcyTAxUkVqQEHa4sFOYQnPAOegQIGxAB..i\u0026w=1200\u0026h=1600\u0026hcb=2\u0026ved=2ahUKEwj4oq-umcyTAxUkVqQEHa4sFOYQnPAOegQIGxAB"
+  }
+]

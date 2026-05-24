@@ -1,0 +1,137 @@
+[
+  {
+    "Uuid": "082966bb-6930-4670-a0e0-0142090cb895",
+    "Name": "Playstation 5",
+    "Constructor": "Sony",
+    "PowerTFlops": 10.28,
+    "ReleaseYear": 2020,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/PlayStation_5_and_DualSense_with_transparent_background.png/960px-PlayStation_5_and_DualSense_with_transparent_background.png",
+    "Description": "La PlayStation 5 (abr\u00E9g\u00E9e officiellement en PS5) est la console de jeux vid\u00E9o de salon de neuvi\u00E8me g\u00E9n\u00E9ration d\u00E9velopp\u00E9e par Sony Interactive Entertainment. Elle est commercialis\u00E9e le 12 novembre 2020 aux \u00C9tats-Unis, au Canada, en Australie et au Japon, puis le 19 novembre en Europe et dans le reste du monde. Elle succ\u00E8de \u00E0 la PlayStation 4, bien que cette derni\u00E8re reste commercialis\u00E9e en parall\u00E8le.\nAu 30 juin 2025, Sony a distribu\u00E9 plus de 80,3 millions de consoles dans le monde, ce qui en fait la 11e console la plus vendue."
+  },
+  {
+    "Uuid": "1c6c77e4-6a1e-4d5e-b9d5-8e9d6c1a9e21",
+    "Name": "Xbox Series X",
+    "Constructor": "Microsoft",
+    "PowerTFlops": 12,
+    "ReleaseYear": 2020,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Xbox_Series_X_mit_Controller_%28transparent_background%29.png",
+    "Description": "La Xbox Series X est la console la plus puissante de Microsoft. Elle fait partie de la neuvi\u00E8me g\u00E9n\u00E9ration et met l\u0027accent sur la r\u00E9trocompatibilit\u00E9, la performance et les services comme le Xbox Game Pass."
+  },
+  {
+    "Uuid": "a7f1c6a9-3e3f-4e42-8c7a-5d6c89a77e10",
+    "Name": "Xbox Series S",
+    "Constructor": "Microsoft",
+    "PowerTFlops": 4,
+    "ReleaseYear": 2020,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/55/Xbox_Series_S_with_controller_%28transparent_background%29.png/960px-Xbox_Series_S_with_controller_%28transparent_background%29.png",
+    "Description": "La Xbox Series S est une version plus compacte et enti\u00E8rement d\u00E9mat\u00E9rialis\u00E9e de la Series X. Elle vise le jeu en 1440p avec un prix plus accessible."
+  },
+  {
+    "Uuid": "f3d2c6b4-5a3a-4d8e-b7f5-0c8f6a2b9c41",
+    "Name": "Nintendo Switch",
+    "Constructor": "Nintendo",
+    "PowerTFlops": 0.39,
+    "ReleaseYear": 2017,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Nintendo_Switch_Console.png",
+    "Description": "La Nintendo Switch est une console hybride pouvant \u00EAtre utilis\u00E9e aussi bien en mode portable qu\u0027en mode salon. Elle se distingue par son catalogue de jeux exclusifs embl\u00E9matiques."
+  },
+  {
+    "Uuid": "9b8e2c3a-7d5f-4c91-9c4b-8d6e1a4f3c22",
+    "Name": "PlayStation 4",
+    "Constructor": "Sony",
+    "PowerTFlops": 1.84,
+    "ReleaseYear": 2013,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/PS4-Console-wDS4.png/330px-PS4-Console-wDS4.png",
+    "Description": "La PlayStation 4 est une console de huiti\u00E8me g\u00E9n\u00E9ration qui a connu un immense succ\u00E8s commercial gr\u00E2ce \u00E0 son large catalogue de jeux et ses performances solides pour l\u0027\u00E9poque."
+  },
+  {
+    "Uuid": "c2a9d9b1-1b6f-4e7a-9c1d-5f7a2e3b8d11",
+    "Name": "PlayStation 3",
+    "Constructor": "Sony",
+    "PowerTFlops": 0.23,
+    "ReleaseYear": 2006,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/PS3Versions.png/960px-PS3Versions.png",
+    "Description": "La PlayStation 3 est une console de septi\u00E8me g\u00E9n\u00E9ration d\u00E9velopp\u00E9e par Sony. Elle introduit le lecteur Blu-ray et le service PlayStation Network."
+  },
+  {
+    "Uuid": "7a6d4e2c-8b1a-4f7c-9d2e-3c5f8a1b9d44",
+    "Name": "Xbox 360",
+    "Constructor": "Microsoft",
+    "PowerTFlops": 0.24,
+    "ReleaseYear": 2005,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/03/Xbox-360-Consoles-Infobox.png/1280px-Xbox-360-Consoles-Infobox.png",
+    "Description": "La Xbox 360 est une console de septi\u00E8me g\u00E9n\u00E9ration qui a popularis\u00E9 le jeu en ligne sur console avec Xbox Live."
+  },
+  {
+    "Uuid": "3e9a1d6f-5c4b-4a8d-8b1f-2c7a9e5d1a55",
+    "Name": "Nintendo Wii",
+    "Constructor": "Nintendo",
+    "PowerTFlops": 0.12,
+    "ReleaseYear": 2006,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f3/Wii-Console.png/960px-Wii-Console.png",
+    "Description": "La Nintendo Wii est une console de septi\u00E8me g\u00E9n\u00E9ration connue pour ses manettes \u00E0 d\u00E9tection de mouvement et son orientation grand public."
+  },
+  {
+    "Uuid": "5f7c8a9e-4d3b-4f1a-8c2d-6a9e1b5c3f66",
+    "Name": "Nintendo GameCube",
+    "Constructor": "Nintendo",
+    "PowerTFlops": 0.02,
+    "ReleaseYear": 2001,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/GameCube-Console-Set.png",
+    "Description": "La Nintendo GameCube est une console de sixi\u00E8me g\u00E9n\u00E9ration utilisant des mini-disques optiques et proposant de nombreuses licences cultes."
+  },
+  {
+    "Uuid": "8d2e1c9b-6a7f-4c3d-9b5a-1e8f7c2a4d77",
+    "Name": "PlayStation 2",
+    "Constructor": "Sony",
+    "PowerTFlops": 0.006,
+    "ReleaseYear": 2000,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/PS2-Versions.png/960px-PS2-Versions.png",
+    "Description": "La PlayStation 2 est la console la plus vendue de l\u0027histoire. Elle a marqu\u00E9 durablement l\u0027industrie du jeu vid\u00E9o avec un catalogue immense."
+  },
+  {
+    "Uuid": "1b9a7c6e-4f8d-4e2a-9c1f-5d3a2e8b6c88",
+    "Name": "Sega Dreamcast",
+    "Constructor": "Sega",
+    "PowerTFlops": 0.01,
+    "ReleaseYear": 1998,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Dreamcast-Console-Set.png/1920px-Dreamcast-Console-Set.png",
+    "Description": "La Dreamcast est la derni\u00E8re console de salon de Sega. En avance sur son temps, elle proposait d\u00E9j\u00E0 le jeu en ligne."
+  },
+  {
+    "Uuid": "728ea774-227b-491c-938d-32f4b368737b",
+    "Name": "Playstation",
+    "Constructor": "Sony",
+    "PowerTFlops": 0,
+    "ReleaseYear": 1995,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/PSX-Console-wController.png",
+    "Description": "Premi\u00E8re console de jeux vid\u00E9o par Sony sortie en 1995 en Europe"
+  },
+  {
+    "Uuid": "6961f716-3d52-4d48-8ae2-8d63da8005fc",
+    "Name": "Playstation Portable (PSP)",
+    "Constructor": "Sony",
+    "PowerTFlops": 1,
+    "ReleaseYear": 2005,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5d/Sony-PSP-1000-Body.png",
+    "Description": "Elle marque un tournant dans l\u0027histoire des consoles portables, car elle propose une qualit\u00E9 d\u0027image et des capacit\u00E9s g\u00E9n\u00E9rales approchant celles de la PlayStation 2, une console de salon."
+  },
+  {
+    "Uuid": "3877809c-a261-485f-8fb5-99aa9761e2cf",
+    "Name": "Xbox",
+    "Constructor": "Microsoft",
+    "PowerTFlops": 1,
+    "ReleaseYear": 2001,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Xbox-Console-Set.png",
+    "Description": "La Xbox de Microsoft est une console de jeux vid\u00E9o sortie aux \u00C9tats-Unis le 15 novembre 2001. Microsoft fait avec elle ses premiers pas dans ce secteur, apr\u00E8s avoir collabor\u00E9 avec Sega pour porter Windows CE sur Dreamcast, et apr\u00E8s avoir d\u00E9velopp\u00E9 depuis plusieurs ann\u00E9es des jeux Microsoft Game Studios et des accessoires de jeux vid\u00E9o SideWinder pour les PC sous Windows (98 et 95)."
+  },
+  {
+    "Uuid": "1c115a5f-ccb1-4f13-b605-3514394d8183",
+    "Name": "Switch 2",
+    "Constructor": "Nintendo",
+    "PowerTFlops": 3,
+    "ReleaseYear": 2025,
+    "ImgUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/Nintendo_Switch_2-Spieleequipment_20250605.png/1920px-Nintendo_Switch_2-Spieleequipment_20250605.png",
+    "Description": "Console de jeux vid\u00E9o produite depuis 2025 par le constructeur japonais Nintendo. \u00C0 l\u0027instar de la Nintendo Switch, sortie en 2017, il s\u0027agit d\u0027une console hybride, con\u00E7ue pour \u00EAtre utilis\u00E9e aussi bien comme console portable que comme console de salon, gr\u00E2ce \u00E0 sa station d\u0027accueil reli\u00E9e \u00E0 un t\u00E9l\u00E9viseur."
+  }
+]

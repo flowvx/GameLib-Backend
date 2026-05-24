@@ -1,0 +1,6 @@
+@GameLib_HostAddress = http://localhost:5220
+
+GET {{GameLib_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
